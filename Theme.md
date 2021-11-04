@@ -12,11 +12,21 @@ I decided on these types of themes based on textures that I found (which you can
 
 These questions below helped me with solidifying the theme of the map.
 
-- Where is this place in the world? An abandoned factory in a run down city.
-- What happened here recently? Inhuman experiments that have pushed people away from the city. 
-- What rooms do this area normally contain? Rooms that have a ton of unnecessary materials, blood stained rooms, control room and machinery room. 
-- What should the player be on the lookout for? Clues as to what happened and a way out of the factory.
-- What is about to happen? Player will be trapped and faced with the horrors within the factory.
+- Where is this place in the world? 
+
+     - An abandoned factory in a run down city.
+- What happened here recently? 
+
+     - Inhuman experiments that have pushed people away from the city. 
+- What rooms do this area normally contain? 
+
+     - Rooms that have a ton of unnecessary materials, blood stained rooms, control room and machinery room. 
+- What should the player be on the lookout for?
+
+     - Clues as to what happened and a way out of the factory.
+- What is about to happen?
+   
+     - Player will be trapped and faced with the horrors within the factory.
 
 Here are some images of Wads that I decided on.
 
