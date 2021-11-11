@@ -5,7 +5,7 @@ Here you will find links to all pages that will take you through the process of 
 
 [Theme](https://github.com/jonflores1093/Grid/wiki/Theme)
 
-[Areas and Bubble Diagram](https://github.com/jonflores1093/Grid/wiki/Areas-and-Diagram)
+[Areas and Bubble Diagram](https://github.com/jonflores1093/Grid/wiki/Areas-and-Bubble-Diagram)
 
 [Map Sketches](https://github.com/jonflores1093/Grid/wiki/Map-Sketches) **In Progress
 
