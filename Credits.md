@@ -1,4 +1,4 @@
-## [Home](https://github.com/jonflores1093/Grid/wiki)
+# [Home](https://github.com/jonflores1093/Grid/wiki)
 
 ## Level Design
 Jon Flores - http://jfgdesign.net/Portfolio/
