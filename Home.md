@@ -13,7 +13,7 @@ Here you will find links to all pages that will take you through the process of 
 
 [Enemies](https://github.com/jonflores1093/Grid/wiki/Enemies)
 
-[Metrics](https://github.com/jonflores1093/Grid/wiki/Metrics) **In Progress
+[Metrics](https://github.com/jonflores1093/Grid/wiki/Metrics)
 
 [Grey-Boxing](https://github.com/jonflores1093/Grid/wiki/Grey-Boxing) **In Progress
 
