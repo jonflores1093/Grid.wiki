@@ -9,7 +9,7 @@ Here you will find links to all pages that will take you through the process of 
 
 [Map Sketches](https://github.com/jonflores1093/Grid/wiki/Map-Sketches)
 
-[Walkthrough](https://github,com/jonflores1093/Grid/wiki/Walkthrough)
+[Walkthrough](https://github.com/jonflores1093/Grid/wiki/Walkthrough)
 
 [Enemies](https://github.com/jonflores1093/Grid/wiki/Enemies)
 
