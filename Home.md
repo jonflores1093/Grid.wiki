@@ -15,7 +15,7 @@ Here you will find links to all pages that will take you through the process of 
 
 [Metrics](https://github.com/jonflores1093/Grid/wiki/Metrics)
 
-[Grey-Boxing](https://github.com/jonflores1093/Grid/wiki/Grey-Boxing) **In Progress
+[Grey-Boxing](https://github.com/jonflores1093/Grid/wiki/Grey-Boxing)
 
 [Lighting](https://github.com/jonflores1093/Grid/wiki/Lighting) **In Progress
 
