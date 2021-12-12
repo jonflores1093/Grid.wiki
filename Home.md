@@ -17,6 +17,8 @@ Here you will find links to all pages that will take you through the process of 
 
 [Grey-Boxing](https://github.com/jonflores1093/Grid/wiki/Grey-Boxing)
 
+[Gameplay](https://github.com/jonflores1093/Grid/wiki/Gameplay)
+
 [Lighting](https://github.com/jonflores1093/Grid/wiki/Lighting) **In Progress
 
 [Credits](https://github.com/jonflores1093/Grid/wiki/Credits)
