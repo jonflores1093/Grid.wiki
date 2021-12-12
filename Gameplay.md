@@ -1,6 +1,5 @@
 [Home](https://github.com/jonflores1093/Grid/wiki)
 
-https://youtu.be/BBxwF3ZZ1ZM
 
 # Gameplay
 
