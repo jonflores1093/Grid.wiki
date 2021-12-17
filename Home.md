@@ -19,8 +19,12 @@ Here you will find links to all pages that will take you through the process of 
 
 [Gameplay](https://github.com/jonflores1093/Grid/wiki/Gameplay)
 
-[Playtesting](https://github.com/jonflores1093/Grid/wiki/Playtesting)
+[Playtesting 1](https://github.com/jonflores1093/Grid/wiki/Playtesting-1)
 
-[Lighting](https://github.com/jonflores1093/Grid/wiki/Lighting) **In Progress
+[Playtesting 2](https://github.com/jonflores1093/Grid/wiki/Playtesting-2)
+
+[Iteration](https://github.com/jonflores1093/Grid/wiki/Iteration)
+
+[Lighting and Textures](https://github.com/jonflores1093/Grid/wiki/Lighting-and-Textures) 
 
 [Credits](https://github.com/jonflores1093/Grid/wiki/Credits)
