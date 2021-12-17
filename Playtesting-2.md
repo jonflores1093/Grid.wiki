@@ -24,7 +24,8 @@ After reviewing the results from the playtesting, I was able to come up with a f
 * Buttons were hard to see because of the textures and lack of lighting.
 * Not enough ammo or health in certain rooms with a lot of enemies.
 * Change the ceiling texture in some of the rooms.
-
+* The explosives next to the zombie helped players understand that zombies can only die from that or rocket launchers.
+* The textures really tell the player what the setting of the map is. 
 
 ## Iteration Ideas
 
